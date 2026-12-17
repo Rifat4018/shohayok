@@ -1,0 +1,14 @@
+[Unit]
+Description=Shohayok Applink server
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/shohayok
+ExecStart=/usr/bin/python3 /opt/shohayok/run_server.py --port 8080
+Restart=always
+RestartSec=5
+User=www-data
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

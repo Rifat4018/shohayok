@@ -1,0 +1,31 @@
+# Local data: database, config.json (AppLink password, Gemini/Groq keys, admin PIN hash)
+data/
+*.db
+*.sqlite
+*.sqlite3
+config.json
+
+# Secrets
+.env
+*.env
+*.key
+*.pem
+ngrok.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Exports, logs, archives
+*.csv
+*.log
+*.zip
+
+# Editor / OS
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,233 @@
+{
+ "version": 1,
+ "note": "Short offline answers for common SSC concepts.",
+ "faq": [
+  {
+   "keywords": [
+    "newton",
+    "first law",
+    "1st law",
+    "inertia",
+    "jorotto"
+   ],
+   "answer": "Newton's 1st law: an object stays at rest or moves at constant velocity unless a net force acts on it (inertia)."
+  },
+  {
+   "keywords": [
+    "newton",
+    "second law",
+    "2nd law",
+    "f=ma",
+    "f = ma"
+   ],
+   "answer": "Newton's 2nd law: F = ma. Force equals mass times acceleration; more force gives more acceleration."
+  },
+  {
+   "keywords": [
+    "newton",
+    "third law",
+    "3rd law",
+    "action reaction"
+   ],
+   "answer": "Newton's 3rd law: every action has an equal and opposite reaction."
+  },
+  {
+   "keywords": [
+    "ohm",
+    "ohm's law",
+    "v=ir",
+    "ohmer sutro"
+   ],
+   "answer": "Ohm's law: V = IR. Voltage = current × resistance (at constant temperature)."
+  },
+  {
+   "keywords": [
+    "photosynthesis",
+    "salok",
+    "shaloksongshleshon",
+    "সালোকসংশ্লেষণ"
+   ],
+   "answer": "Photosynthesis: in chloroplasts, plants use sunlight, CO2 and water to make glucose and release oxygen. 6CO2 + 6H2O → C6H12O6 + 6O2."
+  },
+  {
+   "keywords": [
+    "respiration",
+    "shoshon",
+    "শ্বসন"
+   ],
+   "answer": "Respiration: cells break down glucose with oxygen to release energy: C6H12O6 + 6O2 → 6CO2 + 6H2O + energy."
+  },
+  {
+   "keywords": [
+    "pythagoras",
+    "pythagorean",
+    "hypotenuse",
+    "otivuj"
+   ],
+   "answer": "Pythagoras: in a right triangle, hypotenuse² = base² + height² (c² = a² + b²)."
+  },
+  {
+   "keywords": [
+    "speed",
+    "velocity",
+    "gotibeg",
+    "druti"
+   ],
+   "answer": "Speed = distance / time. Velocity is speed with a direction (a vector)."
+  },
+  {
+   "keywords": [
+    "acceleration",
+    "tvoron"
+   ],
+   "answer": "Acceleration = change in velocity / time, unit m/s²."
+  },
+  {
+   "keywords": [
+    "density",
+    "ghonotto"
+   ],
+   "answer": "Density = mass / volume, unit kg/m³."
+  },
+  {
+   "keywords": [
+    "pressure",
+    "chap"
+   ],
+   "answer": "Pressure = force / area, unit pascal (N/m²)."
+  },
+  {
+   "keywords": [
+    "work",
+    "kaj",
+    "joule"
+   ],
+   "answer": "Work = force × displacement, unit joule (J)."
+  },
+  {
+   "keywords": [
+    "kinetic",
+    "gotishokti"
+   ],
+   "answer": "Kinetic energy = ½mv². It depends on mass and the square of speed."
+  },
+  {
+   "keywords": [
+    "potential",
+    "bibhobshokti"
+   ],
+   "answer": "Gravitational potential energy = mgh (mass × g × height)."
+  },
+  {
+   "keywords": [
+    "acid",
+    "base",
+    "ksar",
+    "এসিড",
+    "ক্ষার"
+   ],
+   "answer": "Acids have pH below 7 and turn blue litmus red; bases have pH above 7 and turn red litmus blue."
+  },
+  {
+   "keywords": [
+    "atom",
+    "proton",
+    "electron",
+    "neutron",
+    "poromanu"
+   ],
+   "answer": "An atom has protons (+) and neutrons in the nucleus, and electrons (−) around it. Atomic number = number of protons."
+  },
+  {
+   "keywords": [
+    "periodic table",
+    "porjay sarani"
+   ],
+   "answer": "The periodic table arranges elements by atomic number; elements in the same group have similar properties."
+  },
+  {
+   "keywords": [
+    "cell",
+    "kosh",
+    "কোষ"
+   ],
+   "answer": "The cell is the basic unit of life. Plant cells have a cell wall and chloroplasts; animal cells do not."
+  },
+  {
+   "keywords": [
+    "dna",
+    "gene",
+    "jin"
+   ],
+   "answer": "DNA carries genetic information; a gene is a part of DNA that codes for a trait."
+  },
+  {
+   "keywords": [
+    "heart",
+    "hridpindo",
+    "blood circulation"
+   ],
+   "answer": "The human heart has 4 chambers and pumps blood: right side to the lungs, left side to the body."
+  },
+  {
+   "keywords": [
+    "quadratic",
+    "dighat"
+   ],
+   "answer": "Quadratic ax² + bx + c = 0 has roots x = (−b ± √(b² − 4ac)) / 2a."
+  },
+  {
+   "keywords": [
+    "area of circle",
+    "britto",
+    "circumference"
+   ],
+   "answer": "Circle: area = πr², circumference = 2πr."
+  },
+  {
+   "keywords": [
+    "percentage",
+    "shotokora",
+    "percent"
+   ],
+   "answer": "Percentage = (part / whole) × 100."
+  },
+  {
+   "keywords": [
+    "interest",
+    "munafa",
+    "sud"
+   ],
+   "answer": "Simple interest = principal × rate × time / 100."
+  },
+  {
+   "keywords": [
+    "noun",
+    "bisheshyo"
+   ],
+   "answer": "A noun names a person, place, thing or idea (e.g. Dhaka, book, honesty)."
+  },
+  {
+   "keywords": [
+    "tense",
+    "kal"
+   ],
+   "answer": "Tense shows time: present (I go), past (I went), future (I will go)."
+  },
+  {
+   "keywords": [
+    "binary",
+    "decimal to binary"
+   ],
+   "answer": "To convert decimal to binary, divide by 2 repeatedly and read the remainders from bottom to top (e.g. 5 = 101)."
+  },
+  {
+   "keywords": [
+    "language movement",
+    "21 february",
+    "bhasha andolon"
+   ],
+   "answer": "On 21 February 1952 students died protecting Bangla; UNESCO marks it as International Mother Language Day."
+  }
+ ]
+}

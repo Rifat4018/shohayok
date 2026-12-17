@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Shohayok: start screen", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Shohayok: Banglalink / Operator", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["--admin"], "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Shohayok: Customer app", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["--customer"], "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Shohayok: server only (live callbacks)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_server.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"}
+  ]
+}
