@@ -1,0 +1,846 @@
+{
+ "version": 1,
+ "note": "SSC-level practice questions. Edit in Content Studio.",
+ "questions": [
+  {
+   "id": "Q001",
+   "subject": "Physics",
+   "question": "SI unit of force?",
+   "options": [
+    "Joule",
+    "Newton",
+    "Watt",
+    "Pascal"
+   ],
+   "answer": 1,
+   "explanation": "Force is measured in newton (N). 1 N = 1 kg·m/s².",
+   "level": "SSC"
+  },
+  {
+   "id": "Q002",
+   "subject": "Physics",
+   "question": "Speed of light in vacuum is about?",
+   "options": [
+    "3×10^8 m/s",
+    "3×10^6 m/s",
+    "3×10^5 m/s",
+    "340 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Light travels about 3×10^8 m/s; 340 m/s is roughly the speed of sound in air.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q003",
+   "subject": "Physics",
+   "question": "Unit of electric resistance?",
+   "options": [
+    "Volt",
+    "Ampere",
+    "Ohm",
+    "Coulomb"
+   ],
+   "answer": 2,
+   "explanation": "Resistance is measured in ohm (Ω). Ohm's law: V = IR.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q004",
+   "subject": "Physics",
+   "question": "Acceleration due to gravity on Earth is about?",
+   "options": [
+    "9.8 m/s²",
+    "8.9 m/s²",
+    "1.6 m/s²",
+    "98 m/s²"
+   ],
+   "answer": 0,
+   "explanation": "g ≈ 9.8 m/s² near Earth's surface.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q005",
+   "subject": "Physics",
+   "question": "Which one is a vector quantity?",
+   "options": [
+    "Mass",
+    "Speed",
+    "Velocity",
+    "Time"
+   ],
+   "answer": 2,
+   "explanation": "Velocity has magnitude and direction, so it is a vector.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q006",
+   "subject": "Physics",
+   "question": "Work = Force × ?",
+   "options": [
+    "Time",
+    "Displacement",
+    "Mass",
+    "Speed"
+   ],
+   "answer": 1,
+   "explanation": "Work = force × displacement in the direction of the force.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q007",
+   "subject": "Physics",
+   "question": "Sound cannot travel through?",
+   "options": [
+    "Water",
+    "Iron",
+    "Air",
+    "Vacuum"
+   ],
+   "answer": 3,
+   "explanation": "Sound needs a medium; it cannot travel through vacuum.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q008",
+   "subject": "Physics",
+   "question": "1 kWh equals?",
+   "options": [
+    "3.6×10^6 J",
+    "1000 J",
+    "3600 J",
+    "3.6×10^3 J"
+   ],
+   "answer": 0,
+   "explanation": "1 kWh = 1000 W × 3600 s = 3.6×10^6 J.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q009",
+   "subject": "Physics",
+   "question": "Unit of power?",
+   "options": [
+    "Joule",
+    "Watt",
+    "Newton",
+    "Hertz"
+   ],
+   "answer": 1,
+   "explanation": "Power = work/time, measured in watt (W).",
+   "level": "SSC"
+  },
+  {
+   "id": "Q010",
+   "subject": "Physics",
+   "question": "Which lens corrects short-sightedness (myopia)?",
+   "options": [
+    "Convex",
+    "Concave",
+    "Cylindrical",
+    "Bifocal only"
+   ],
+   "answer": 1,
+   "explanation": "A concave (diverging) lens corrects myopia.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q011",
+   "subject": "Chemistry",
+   "question": "Chemical symbol of sodium?",
+   "options": [
+    "S",
+    "So",
+    "Na",
+    "Sd"
+   ],
+   "answer": 2,
+   "explanation": "Sodium's symbol Na comes from its Latin name natrium.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q012",
+   "subject": "Chemistry",
+   "question": "pH of pure water at 25°C?",
+   "options": [
+    "0",
+    "7",
+    "10",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "Pure water is neutral: pH 7.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q013",
+   "subject": "Chemistry",
+   "question": "Atomic number of carbon?",
+   "options": [
+    "6",
+    "8",
+    "12",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "Carbon has 6 protons, so atomic number 6.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q014",
+   "subject": "Chemistry",
+   "question": "Which gas is the largest part of air?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Argon"
+   ],
+   "answer": 2,
+   "explanation": "Air is about 78% nitrogen.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q015",
+   "subject": "Chemistry",
+   "question": "Formula of common salt?",
+   "options": [
+    "KCl",
+    "NaCl",
+    "CaCO3",
+    "NaOH"
+   ],
+   "answer": 1,
+   "explanation": "Table salt is sodium chloride, NaCl.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q016",
+   "subject": "Chemistry",
+   "question": "Zinc + dilute HCl gives which gas?",
+   "options": [
+    "Oxygen",
+    "Chlorine",
+    "Hydrogen",
+    "Nitrogen"
+   ],
+   "answer": 2,
+   "explanation": "Zn + 2HCl → ZnCl2 + H2 (hydrogen gas).",
+   "level": "SSC"
+  },
+  {
+   "id": "Q017",
+   "subject": "Chemistry",
+   "question": "Avogadro's number is about?",
+   "options": [
+    "6.022×10^23",
+    "3×10^8",
+    "9.8",
+    "1.6×10^-19"
+   ],
+   "answer": 0,
+   "explanation": "One mole contains about 6.022×10^23 particles.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q018",
+   "subject": "Chemistry",
+   "question": "Iron rusts when it gets?",
+   "options": [
+    "Only water",
+    "Only oxygen",
+    "Water and oxygen",
+    "Nitrogen"
+   ],
+   "answer": 2,
+   "explanation": "Rusting needs both water (moisture) and oxygen.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q019",
+   "subject": "Biology",
+   "question": "Powerhouse of the cell?",
+   "options": [
+    "Nucleus",
+    "Ribosome",
+    "Mitochondria",
+    "Golgi body"
+   ],
+   "answer": 2,
+   "explanation": "Mitochondria release energy (ATP) by respiration.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q020",
+   "subject": "Biology",
+   "question": "Photosynthesis happens in?",
+   "options": [
+    "Mitochondria",
+    "Chloroplast",
+    "Nucleus",
+    "Vacuole"
+   ],
+   "answer": 1,
+   "explanation": "Chloroplasts contain chlorophyll that captures light.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q021",
+   "subject": "Biology",
+   "question": "Normal human body temperature?",
+   "options": [
+    "35°C",
+    "37°C",
+    "39°C",
+    "40°C"
+   ],
+   "answer": 1,
+   "explanation": "About 37°C (98.4–98.6°F).",
+   "level": "SSC"
+  },
+  {
+   "id": "Q022",
+   "subject": "Biology",
+   "question": "How many chambers does the human heart have?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Two atria and two ventricles: 4 chambers.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q023",
+   "subject": "Biology",
+   "question": "Which protein in red blood cells carries oxygen?",
+   "options": [
+    "Insulin",
+    "Haemoglobin",
+    "Keratin",
+    "Pepsin"
+   ],
+   "answer": 1,
+   "explanation": "Haemoglobin binds oxygen in red blood cells.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q024",
+   "subject": "Biology",
+   "question": "Largest organ of the human body?",
+   "options": [
+    "Liver",
+    "Brain",
+    "Skin",
+    "Lungs"
+   ],
+   "answer": 2,
+   "explanation": "Skin is the largest organ by area and weight.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q025",
+   "subject": "Biology",
+   "question": "Which vitamin does the body make with sunlight?",
+   "options": [
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "answer": 2,
+   "explanation": "Skin makes vitamin D when exposed to sunlight.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q026",
+   "subject": "Math",
+   "question": "Value of π (pi) to 4 decimals?",
+   "options": [
+    "3.1416",
+    "3.1428",
+    "3.1214",
+    "3.4116"
+   ],
+   "answer": 0,
+   "explanation": "π ≈ 3.1416.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q027",
+   "subject": "Math",
+   "question": "(a + b)² = ?",
+   "options": [
+    "a² + b²",
+    "a² + 2ab + b²",
+    "a² − 2ab + b²",
+    "2a + 2b"
+   ],
+   "answer": 1,
+   "explanation": "(a+b)² = a² + 2ab + b².",
+   "level": "SSC"
+  },
+  {
+   "id": "Q028",
+   "subject": "Math",
+   "question": "Sum of the angles of a triangle?",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": 1,
+   "explanation": "Interior angles of any triangle add to 180°.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q029",
+   "subject": "Math",
+   "question": "If 2x + 3 = 11, x = ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "2x = 8, so x = 4.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q030",
+   "subject": "Math",
+   "question": "Square root of 144?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "12 × 12 = 144.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q031",
+   "subject": "Math",
+   "question": "Area of a circle of radius r?",
+   "options": [
+    "2πr",
+    "πr²",
+    "πd",
+    "2r²"
+   ],
+   "answer": 1,
+   "explanation": "Area = πr²; circumference = 2πr.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q032",
+   "subject": "Math",
+   "question": "15% of 200?",
+   "options": [
+    "15",
+    "20",
+    "30",
+    "45"
+   ],
+   "answer": 2,
+   "explanation": "200 × 15/100 = 30.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q033",
+   "subject": "Math",
+   "question": "LCM of 4 and 6?",
+   "options": [
+    "2",
+    "12",
+    "24",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "Multiples of 4: 4, 8, 12; of 6: 6, 12 → LCM 12.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q034",
+   "subject": "Math",
+   "question": "log₁₀(1000) = ?",
+   "options": [
+    "2",
+    "3",
+    "10",
+    "100"
+   ],
+   "answer": 1,
+   "explanation": "10³ = 1000, so log₁₀1000 = 3.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q035",
+   "subject": "Math",
+   "question": "Right triangle with sides 3 and 4: hypotenuse?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "√(3² + 4²) = √25 = 5.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q036",
+   "subject": "ICT",
+   "question": "Binary of decimal 5?",
+   "options": [
+    "100",
+    "101",
+    "110",
+    "111"
+   ],
+   "answer": 1,
+   "explanation": "5 = 4 + 1 = 101 in binary.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q037",
+   "subject": "ICT",
+   "question": "1 byte = ? bits",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "One byte is 8 bits.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q038",
+   "subject": "ICT",
+   "question": "CPU stands for?",
+   "options": [
+    "Central Processing Unit",
+    "Computer Power Unit",
+    "Control Program Unit",
+    "Central Print Unit"
+   ],
+   "answer": 0,
+   "explanation": "CPU = Central Processing Unit.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q039",
+   "subject": "ICT",
+   "question": "HTML is used to?",
+   "options": [
+    "Make web pages",
+    "Edit photos",
+    "Calculate taxes",
+    "Run a CPU"
+   ],
+   "answer": 0,
+   "explanation": "HTML structures web pages.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q040",
+   "subject": "ICT",
+   "question": "Which is an input device?",
+   "options": [
+    "Monitor",
+    "Printer",
+    "Keyboard",
+    "Speaker"
+   ],
+   "answer": 2,
+   "explanation": "A keyboard sends input to the computer.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q041",
+   "subject": "English",
+   "question": "Synonym of 'rapid'?",
+   "options": [
+    "Slow",
+    "Quick",
+    "Late",
+    "Weak"
+   ],
+   "answer": 1,
+   "explanation": "Rapid means quick or fast.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q042",
+   "subject": "English",
+   "question": "Past tense of 'go'?",
+   "options": [
+    "Goed",
+    "Gone",
+    "Went",
+    "Going"
+   ],
+   "answer": 2,
+   "explanation": "go → went → gone.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q043",
+   "subject": "English",
+   "question": "Plural of 'child'?",
+   "options": [
+    "Childs",
+    "Children",
+    "Childes",
+    "Childrens"
+   ],
+   "answer": 1,
+   "explanation": "Child → children (irregular plural).",
+   "level": "SSC"
+  },
+  {
+   "id": "Q044",
+   "subject": "English",
+   "question": "Antonym of 'ancient'?",
+   "options": [
+    "Old",
+    "Modern",
+    "Historic",
+    "Past"
+   ],
+   "answer": 1,
+   "explanation": "Ancient means very old; the opposite is modern.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q045",
+   "subject": "English",
+   "question": "She ___ to school every day.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "gone"
+   ],
+   "answer": 1,
+   "explanation": "Third-person singular present takes -es: she goes.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q046",
+   "subject": "Bangladesh",
+   "question": "International Mother Language Day is on?",
+   "options": [
+    "16 December",
+    "26 March",
+    "21 February",
+    "14 April"
+   ],
+   "answer": 2,
+   "explanation": "21 February honours the 1952 Language Movement martyrs.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q047",
+   "subject": "Bangladesh",
+   "question": "Independence Day of Bangladesh?",
+   "options": [
+    "26 March",
+    "16 December",
+    "21 February",
+    "15 August"
+   ],
+   "answer": 0,
+   "explanation": "Independence Day is 26 March.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q048",
+   "subject": "Bangladesh",
+   "question": "Victory Day of Bangladesh?",
+   "options": [
+    "26 March",
+    "16 December",
+    "1 May",
+    "7 March"
+   ],
+   "answer": 1,
+   "explanation": "Victory Day is 16 December (1971).",
+   "level": "SSC"
+  },
+  {
+   "id": "Q049",
+   "subject": "Bangladesh",
+   "question": "Which is the largest mangrove forest?",
+   "options": [
+    "Lawachara",
+    "Sundarbans",
+    "Madhupur",
+    "Bhawal"
+   ],
+   "answer": 1,
+   "explanation": "The Sundarbans is the world's largest mangrove forest.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q050",
+   "subject": "Bangladesh",
+   "question": "National flower of Bangladesh?",
+   "options": [
+    "Rose",
+    "Shapla (water lily)",
+    "Shimul",
+    "Krishnachura"
+   ],
+   "answer": 1,
+   "explanation": "The national flower is the shapla (water lily).",
+   "level": "SSC"
+  },
+  {
+   "id": "Q051",
+   "subject": "Bangladesh",
+   "question": "National poet of Bangladesh?",
+   "options": [
+    "Rabindranath Tagore",
+    "Jibanananda Das",
+    "Kazi Nazrul Islam",
+    "Jasimuddin"
+   ],
+   "answer": 2,
+   "explanation": "Kazi Nazrul Islam is the national poet.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q052",
+   "subject": "Bangladesh",
+   "question": "Who wrote the national anthem 'Amar Shonar Bangla'?",
+   "options": [
+    "Kazi Nazrul Islam",
+    "Rabindranath Tagore",
+    "Lalon",
+    "D. L. Roy"
+   ],
+   "answer": 1,
+   "explanation": "Rabindranath Tagore wrote 'Amar Shonar Bangla'.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q053",
+   "subject": "Bangladesh",
+   "question": "How many administrative divisions does Bangladesh have?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "Bangladesh has 8 divisions.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q054",
+   "subject": "Bangladesh",
+   "question": "Longest natural sea beach in Bangladesh?",
+   "options": [
+    "Kuakata",
+    "Cox's Bazar",
+    "Patenga",
+    "Saint Martin"
+   ],
+   "answer": 1,
+   "explanation": "Cox's Bazar has the longest natural sea beach.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q055",
+   "subject": "General",
+   "question": "Largest planet in the solar system?",
+   "options": [
+    "Earth",
+    "Saturn",
+    "Jupiter",
+    "Mars"
+   ],
+   "answer": 2,
+   "explanation": "Jupiter is the largest planet.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q056",
+   "subject": "General",
+   "question": "Planet closest to the Sun?",
+   "options": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Earth"
+   ],
+   "answer": 1,
+   "explanation": "Mercury is the closest planet to the Sun.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q057",
+   "subject": "General",
+   "question": "How many continents are there?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "There are 7 continents.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q058",
+   "subject": "General",
+   "question": "Water boils at sea level at?",
+   "options": [
+    "90°C",
+    "100°C",
+    "110°C",
+    "120°C"
+   ],
+   "answer": 1,
+   "explanation": "At 1 atmosphere, water boils at 100°C.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q059",
+   "subject": "General",
+   "question": "Which gas do plants take in for photosynthesis?",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Hydrogen"
+   ],
+   "answer": 2,
+   "explanation": "Plants use CO2 and water to make glucose and release O2.",
+   "level": "SSC"
+  },
+  {
+   "id": "Q060",
+   "subject": "General",
+   "question": "How many days are there in a leap year?",
+   "options": [
+    "364",
+    "365",
+    "366",
+    "367"
+   ],
+   "answer": 2,
+   "explanation": "A leap year has 366 days.",
+   "level": "SSC"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "disclaimer": "Information only. Always confirm on the official portal. Shohayok is not a government service.",
+ "general_helpline": "333",
+ "services": [
+  {
+   "id": "nid",
+   "icon": "shield",
+   "name": "NID correction",
+   "name_bn": "এনআইডি সংশোধন",
+   "keywords": [
+    "nid",
+    "voter",
+    "voter id",
+    "jatiyo",
+    "porichoy",
+    "id card",
+    "smart card",
+    "এনআইডি",
+    "ভোটার",
+    "জাতীয় পরিচয়"
+   ],
+   "summary": "Correct NID online at services.nidw.gov.bd. Fee about Tk230 first time (by category). Help: 105.",
+   "steps": [
+    "Register at services.nidw.gov.bd with your NID number, date of birth and district",
+    "Log in, open Profile and press Edit; the fee for your correction type is shown",
+    "Pay the fee by bKash, Nagad or Rocket and keep the receipt",
+    "Change the wrong fields and upload scans of supporting papers",
+    "Submit and track the status in the portal; follow any hearing notice from the election office"
+   ],
+   "documents": [
+    "Birth registration certificate",
+    "SSC or equivalent certificate (for name or date of birth)",
+    "Parents' NID (for parent-name corrections)",
+    "Other proof for the field you change"
+   ],
+   "fee": "About Tk 230 first time, Tk 345 second time; amount depends on correction category",
+   "time": "A corrected card can take up to two months",
+   "portal": "services.nidw.gov.bd",
+   "helpline": "105",
+   "verified": true,
+   "source": "Daily Sun guide; UNB; tottho guide (fees by category)",
+   "last_checked": "2026-12-09"
+  },
+  {
+   "id": "birth",
+   "icon": "users",
+   "name": "Birth registration",
+   "name_bn": "জন্ম নিবন্ধন",
+   "keywords": [
+    "birth",
+    "jonmo",
+    "jonmo nibondhon",
+    "birth certificate",
+    "জন্ম",
+    "নিবন্ধন"
+   ],
+   "summary": "Apply at bdris.gov.bd. Free within 45 days of birth; Tk25 up to 5 years; Tk50 after 5 years.",
+   "steps": [
+    "Open bdris.gov.bd and choose Birth Registration Application",
+    "Fill in the child's and parents' details",
+    "Print the application form",
+    "Submit it with documents at your Union Parishad / municipality / city office",
+    "Pay the fee if applicable and collect the certificate"
+   ],
+   "documents": [
+    "EPI vaccination card or hospital certificate (child 0–45 days)",
+    "Parents' NID or birth registration",
+    "Proof of address (e.g. holding tax receipt)"
+   ],
+   "fee": "Free within 45 days; Tk 25 after 45 days up to 5 years; Tk 50 after 5 years; date-of-birth correction Tk 100",
+   "time": "Usually within about 7 days if the information is correct",
+   "portal": "bdris.gov.bd",
+   "helpline": "333",
+   "verified": true,
+   "source": "Jagonews24 (government fee information); bdstall guide",
+   "last_checked": "2026-12-09"
+  },
+  {
+   "id": "namjari",
+   "icon": "map",
+   "name": "Land mutation (namjari)",
+   "name_bn": "জমির নামজারি",
+   "keywords": [
+    "namjari",
+    "mutation",
+    "kharij",
+    "jomi",
+    "land",
+    "khatian",
+    "নামজারি",
+    "জমি",
+    "খারিজ",
+    "খতিয়ান"
+   ],
+   "summary": "Apply online at mutation.land.gov.bd. Total fee Tk1,170 (20+50+1,000+100), paid online.",
+   "steps": [
+    "Apply online at mutation.land.gov.bd (one application per mouza)",
+    "Pay Tk 20 court fee and Tk 50 notice fee online",
+    "Attend the hearing at the AC (Land) office if called",
+    "After approval pay Tk 1,100 online (record correction Tk 1,000 + khatian copy Tk 100)",
+    "Download the khatian / DCR with QR code"
+   ],
+   "documents": [
+    "Deed (dolil) copy",
+    "Previous khatian / porcha",
+    "Latest land development tax receipt (ldtax.gov.bd)",
+    "Applicant's NID and photo",
+    "Warish certificate if inherited land"
+   ],
+   "fee": "Tk 1,170 total: court fee 20 + notice 50 + record correction 1,000 + khatian copy 100",
+   "time": "Depends on the AC (Land) office",
+   "portal": "mutation.land.gov.bd",
+   "helpline": "16122",
+   "verified": true,
+   "source": "BSS; The Daily Star; bdnews24 (Ministry of Land notice)",
+   "last_checked": "2026-12-09"
+  },
+  {
+   "id": "oldage",
+   "icon": "users",
+   "name": "Old age allowance",
+   "name_bn": "বয়স্ক ভাতা",
+   "keywords": [
+    "bhata",
+    "allowance",
+    "boyosko",
+    "old age",
+    "boyoshko",
+    "ভাতা",
+    "বয়স্ক"
+   ],
+   "summary": "Men 65+, women 62+ from low-income families. Apply online at mis.bhata.gov.bd when applications open.",
+   "steps": [
+    "Check eligibility: men 65+, women 62+, low income, no other government pension or allowance",
+    "Wait for the application window announced by the Department of Social Services",
+    "Apply at mis.bhata.gov.bd/online-application with NID and a mobile number registered in your own NID",
+    "Verification by the union / upazila social services committee",
+    "If selected, the allowance is paid by G2P to your mobile account or bank"
+   ],
+   "documents": [
+    "NID",
+    "Mobile number registered with your own NID",
+    "Photo"
+   ],
+   "fee": "Free to apply",
+   "time": "Selection depends on quota and verification",
+   "portal": "mis.bhata.gov.bd",
+   "helpline": "333",
+   "verified": true,
+   "source": "BSS (DSS directive); DSS district portals",
+   "last_checked": "2026-12-09"
+  },
+  {
+   "id": "passport",
+   "icon": "globe",
+   "name": "E-passport",
+   "name_bn": "ই-পাসপোর্ট",
+   "keywords": [
+    "passport",
+    "e-passport",
+    "epassport",
+    "pasport",
+    "পাসপোর্ট"
+   ],
+   "summary": "Apply at epassport.gov.bd, pay online, then give fingerprints and photo at your passport office.",
+   "steps": [
+    "Apply online at epassport.gov.bd",
+    "Choose pages, validity and delivery type",
+    "Pay the fee online",
+    "Visit the passport office for biometrics",
+    "Collect the passport when ready"
+   ],
+   "documents": [
+    "NID (or birth registration for under 18)",
+    "Payment slip",
+    "Other papers if your case needs them"
+   ],
+   "fee": "Depends on pages, validity and delivery speed — check epassport.gov.bd before paying",
+   "time": "Depends on delivery type",
+   "portal": "epassport.gov.bd",
+   "helpline": "333",
+   "verified": false,
+   "source": "Fee not verified in this build — confirm on epassport.gov.bd",
+   "last_checked": "2026-12-09"
+  }
+ ]
+}
